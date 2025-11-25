@@ -7,3 +7,5 @@ const sum = (a, b) => {
 //git add filename ->select current filename
 //git commit -m message -> to save
 //git status
+//git branch
+//git checkout -b branchname
